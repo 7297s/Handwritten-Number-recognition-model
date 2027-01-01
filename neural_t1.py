@@ -29,10 +29,8 @@ def h_l1(no_nodes = 128):
 def h_l2(no_nodes = 16):
     nodes = np.array([ 0 for x in range(nodes)])
     
-
-
-
-def nodes(image_grid, )
+def nodes(image_grid):
+    pass
 
 
 
